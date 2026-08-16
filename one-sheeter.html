@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Prospect Automation Engine — Service Package</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"/>
+<style>
+/* ── PRINT RESET ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:       #0a0e1a;
+  --ink-2:     #1e293b;
+  --ink-3:     #334155;
+  --muted:     #64748b;
+  --muted-2:   #94a3b8;
+  --rule:      #e2e8f0;
+  --blue:      #0ea5e9;
+  --blue-dark: #0369a1;
+  --cyan:      #06b6d4;
+  --purple:    #7c3aed;
+  --gold:      #d97706;
+  --gold-bg:   #fffbeb;
+  --green:     #059669;
+  --green-bg:  #f0fdf4;
+  --white:     #ffffff;
+  --bg-light:  #f8fafc;
+  --accent-bg: #eff6ff;
+}
+
+html { font-size: 10.5pt; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ── PAGE SHELL (screen preview) ── */
+.page {
+  width: 8.5in;
+  min-height: 11in;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media screen {
+  body { background: #d1d5db; padding: 32px 0; }
+  .page { box-shadow: 0 4px 40px rgba(0,0,0,0.18); }
+}
+
+@media print {
+  body { background: white; padding: 0; }
+  .page { width: 100%; min-height: 0; box-shadow: none; }
+  .no-print { display: none !important; }
+}
+
+/* ── HEADER BAND ── */
+.header {
+  background: linear-gradient(135deg, #07090f 0%, #0d1b2e 60%, #071a2e 100%);
+  padding: 28pt 36pt 24pt;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24pt;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+}
+.logo-diamond {
+  width: 32pt; height: 32pt;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  border-radius: 7pt;
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 16pt; font-weight: 900; flex-shrink: 0;
+}
+.logo-text-block { display: flex; flex-direction: column; gap: 1pt; }
+.logo-name { font-size: 13pt; font-weight: 800; color: #fff; letter-spacing: -0.01em; line-height: 1; }
+.logo-sub  { font-size: 7pt; color: #94a3b8; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; }
+
+.header-right { text-align: right; display: flex; flex-direction: column; gap: 4pt; align-items: flex-end; }
+.header-tagline { font-size: 8.5pt; color: #cbd5e1; font-weight: 500; }
+.header-badge {
+  display: inline-flex; align-items: center; gap: 5pt;
+  background: rgba(56,189,248,0.15); border: 1px solid rgba(56,189,248,0.3);
+  border-radius: 100pt; padding: 3pt 10pt; font-size: 7pt; font-weight: 700;
+  color: #38bdf8; text-transform: uppercase; letter-spacing: 0.1em;
+}
+.badge-dot { width: 5pt; height: 5pt; border-radius: 50%; background: #38bdf8; }
+
+/* ── HERO STRIP ── */
+.hero-strip {
+  background: var(--accent-bg);
+  border-bottom: 2pt solid #bfdbfe;
+  padding: 16pt 36pt;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24pt;
+  align-items: center;
+}
+.hero-headline {
+  font-size: 15pt;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.hero-headline span {
+  background: linear-gradient(90deg, #0ea5e9, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-desc {
+  font-size: 8.5pt;
+  color: var(--ink-3);
+  margin-top: 5pt;
+  line-height: 1.6;
+  max-width: 340pt;
+}
+.hero-stats {
+  display: flex;
+  gap: 18pt;
+  flex-shrink: 0;
+}
+.stat-block { display: flex; flex-direction: column; align-items: center; }
+.stat-num { font-size: 16pt; font-weight: 900; color: var(--blue-dark); line-height: 1; }
+.stat-lbl { font-size: 6.5pt; color: var(--muted); text-align: center; margin-top: 2pt; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* ── BODY ── */
+.body-content {
+  flex: 1;
+  padding: 20pt 36pt;
+  display: grid;
+  grid-template-columns: 1fr 200pt;
+  gap: 24pt;
+}
+
+/* ── SECTION LABELS ── */
+.sec-label {
+  font-size: 6.5pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--blue);
+  margin-bottom: 7pt;
+}
+.sec-title {
+  font-size: 11pt;
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 10pt;
+  line-height: 1.2;
+}
+
+/* ── LEFT COL ── */
+.left-col { display: flex; flex-direction: column; gap: 18pt; }
+
+/* Problem/Solution */
+.problem-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10pt;
+}
+.prob-card, .sol-card {
+  border-radius: 8pt;
+  padding: 10pt 12pt;
+}
+.prob-card { background: #fef2f2; border: 1pt solid #fecaca; }
+.sol-card  { background: var(--green-bg); border: 1pt solid #bbf7d0; }
+.ps-label {
+  font-size: 6pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em;
+  margin-bottom: 6pt;
+}
+.prob-card .ps-label { color: #dc2626; }
+.sol-card .ps-label  { color: var(--green); }
+.ps-item {
+  display: flex; align-items: flex-start; gap: 5pt;
+  font-size: 7.5pt; color: var(--ink-3); margin-bottom: 4pt; line-height: 1.4;
+}
+.ps-dot { flex-shrink: 0; margin-top: 2pt; font-size: 8pt; }
+
+/* Pipeline */
+.pipeline-row {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5pt;
+}
+.pipe-box {
+  background: var(--bg-light);
+  border: 1pt solid var(--rule);
+  border-radius: 7pt;
+  padding: 8pt 6pt;
+  text-align: center;
+  position: relative;
+}
+.pipe-box:not(:last-child)::after {
+  content: '▶';
+  position: absolute;
+  right: -8pt;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 6pt;
+  color: var(--muted-2);
+  z-index: 1;
+}
+.pipe-num-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  color: white;
+  font-size: 5.5pt;
+  font-weight: 800;
+  width: 13pt; height: 13pt;
+  border-radius: 50%;
+  line-height: 13pt;
+  text-align: center;
+  margin-bottom: 4pt;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.pipe-name { font-size: 6.5pt; font-weight: 700; color: var(--ink-2); margin-bottom: 2pt; }
+.pipe-tools { font-size: 5.5pt; color: var(--muted); line-height: 1.4; }
+
+/* Before/After table */
+.ba-table { width: 100%; border-collapse: collapse; font-size: 7.5pt; }
+.ba-table th {
+  background: var(--ink);
+  color: white;
+  padding: 5pt 8pt;
+  text-align: left;
+  font-size: 6.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.ba-table th:first-child { border-radius: 5pt 0 0 0; }
+.ba-table th:last-child { border-radius: 0 5pt 0 0; }
+.ba-table td { padding: 5pt 8pt; border-bottom: 1pt solid var(--rule); color: var(--ink-3); vertical-align: top; line-height: 1.45; }
+.ba-table tr:nth-child(even) td { background: var(--bg-light); }
+.ba-table td:first-child { font-weight: 600; color: var(--ink); }
+.bad-cell { color: #dc2626 !important; }
+.good-cell { color: var(--green) !important; font-weight: 600 !important; }
+
+/* ROI Bar */
+.roi-strip {
+  background: linear-gradient(135deg, #0ea5e9 0%, #7c3aed 100%);
+  border-radius: 8pt;
+  padding: 10pt 16pt;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8pt;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.roi-item { text-align: center; }
+.roi-num { font-size: 13pt; font-weight: 900; color: white; line-height: 1; display: block; }
+.roi-desc { font-size: 6pt; color: rgba(255,255,255,0.8); text-align: center; margin-top: 2pt; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* ── RIGHT SIDEBAR ── */
+.right-col { display: flex; flex-direction: column; gap: 12pt; }
+
+.price-card {
+  border-radius: 10pt;
+  padding: 12pt 14pt;
+  border: 1.5pt solid;
+}
+.price-card--starter {
+  border-color: #bfdbfe;
+  background: var(--accent-bg);
+}
+.price-card--audit {
+  border-color: #ddd6fe;
+  background: #faf5ff;
+}
+.price-card--full {
+  border-color: #fde68a;
+  background: var(--gold-bg);
+}
+
+.pc-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 7pt; }
+.pc-tier {
+  font-size: 6pt; font-weight: 800; text-transform: uppercase;
+  letter-spacing: 0.1em; padding: 2pt 7pt; border-radius: 100pt;
+}
+.starter-badge { background: #bfdbfe; color: #1e40af; }
+.audit-badge   { background: #ddd6fe; color: #5b21b6; }
+.full-badge    { background: #fde68a; color: #92400e; }
+.pc-price {
+  font-size: 16pt; font-weight: 900; line-height: 1;
+}
+.starter-price { color: var(--blue-dark); }
+.audit-price   { color: var(--purple); }
+.full-price    { color: var(--gold); }
+.pc-freq { font-size: 6pt; color: var(--muted); }
+.pc-name { font-size: 8.5pt; font-weight: 700; color: var(--ink); margin-bottom: 7pt; }
+.pc-list { list-style: none; display: flex; flex-direction: column; gap: 4pt; }
+.pc-list li { display: flex; align-items: flex-start; gap: 5pt; font-size: 7pt; color: var(--ink-3); line-height: 1.4; }
+.pc-check { flex-shrink: 0; font-size: 7pt; }
+.starter-check { color: var(--blue); }
+.audit-check   { color: var(--purple); }
+.full-check    { color: var(--gold); }
+.pc-cta {
+  margin-top: 10pt; width: 100%; border: none; border-radius: 6pt;
+  padding: 7pt; font-size: 7.5pt; font-weight: 700; cursor: pointer;
+  text-align: center; font-family: 'Inter', sans-serif;
+}
+.starter-cta { background: var(--blue-dark); color: white; }
+.audit-cta   { background: var(--purple); color: white; }
+.full-cta    { background: var(--gold); color: white; }
+
+/* Tech pills */
+.tech-wrap { display: flex; flex-wrap: wrap; gap: 4pt; }
+.tech-p {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 5.5pt; font-weight: 500;
+  background: var(--bg-light); border: 1pt solid var(--rule);
+  color: var(--muted); padding: 2pt 7pt; border-radius: 100pt;
+}
+
+/* Guarantee */
+.guarantee {
+  background: var(--green-bg);
+  border: 1.5pt solid #bbf7d0;
+  border-radius: 8pt;
+  padding: 10pt 12pt;
+  display: flex;
+  align-items: flex-start;
+  gap: 8pt;
+}
+.g-icon { font-size: 14pt; flex-shrink: 0; }
+.g-title { font-size: 7.5pt; font-weight: 800; color: var(--green); margin-bottom: 2pt; }
+.g-desc { font-size: 6.5pt; color: var(--ink-3); line-height: 1.5; }
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--ink);
+  padding: 10pt 36pt;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.footer-left { font-size: 7pt; color: #64748b; }
+.footer-left strong { color: #94a3b8; }
+.footer-contact { text-align: right; display: flex; flex-direction: column; gap: 2pt; }
+.footer-contact a, .footer-contact span { font-size: 7pt; color: #38bdf8; text-decoration: none; }
+
+/* ── PRINT BUTTON (screen only) ── */
+.print-btn {
+  position: fixed; bottom: 28px; right: 28px;
+  background: #0ea5e9; color: white;
+  border: none; border-radius: 12px;
+  padding: 12px 24px; font-size: 14px; font-weight: 700;
+  cursor: pointer; box-shadow: 0 8px 24px rgba(14,165,233,0.4);
+  font-family: 'Inter', sans-serif;
+  transition: background 0.2s, transform 0.2s;
+  z-index: 100;
+}
+.print-btn:hover { background: #0284c7; transform: translateY(-2px); }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-logo">
+      <div class="logo-diamond">&#9672;</div>
+      <div class="logo-text-block">
+        <span class="logo-name">Prospect Automation Engine</span>
+        <span class="logo-sub">AI Revenue Infrastructure &bull; Service Package</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="header-tagline">Private Consulting &bull; 2026</span>
+      <div class="header-badge">
+        <span class="badge-dot"></span>
+        Limited Client Availability
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO STRIP -->
+  <div class="hero-strip">
+    <div>
+      <div class="hero-headline">
+        Your AI Outbound Engine,<br/>
+        <span>Built &amp; Running in Days</span>
+      </div>
+      <div class="hero-desc">
+        A fully autonomous prospect automation system — AWS Agent Core, n8n workflows, and custom skill files — that finds, researches, and emails your best-fit prospects every morning while you sleep. Three engagement tiers from self-serve template to full managed deployment.
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-block">
+        <span class="stat-num">$9.06M</span>
+        <span class="stat-lbl">Attributed Pipeline</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-num">3.4&times;</span>
+        <span class="stat-lbl">Reply Rate Lift</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-num">72%</span>
+        <span class="stat-lbl">Auto MQL Rate</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body-content">
+
+    <!-- LEFT COL -->
+    <div class="left-col">
+
+      <!-- Problem / Solution -->
+      <div>
+        <div class="sec-label">The Problem &amp; The Fix</div>
+        <div class="problem-row">
+          <div class="prob-card">
+            <div class="ps-label">Manual Outbound Today</div>
+            <div class="ps-item"><span class="ps-dot">&#10007;</span> SDRs spend 20+ min researching each lead</div>
+            <div class="ps-item"><span class="ps-dot">&#10007;</span> Generic templates deliver &lt;1% reply rates</div>
+            <div class="ps-item"><span class="ps-dot">&#10007;</span> CRM duplicates &amp; active deals get cold-emailed</div>
+            <div class="ps-item"><span class="ps-dot">&#10007;</span> 48-hour lag between intent signal and first touch</div>
+          </div>
+          <div class="sol-card">
+            <div class="ps-label">Prospect Automation Engine</div>
+            <div class="ps-item"><span class="ps-dot">&#10003;</span> 3-second AI company &amp; role research via Claude 3.5</div>
+            <div class="ps-item"><span class="ps-dot">&#10003;</span> PAS hyper-personalized email per prospect, at scale</div>
+            <div class="ps-item"><span class="ps-dot">&#10003;</span> Real-time CRM dedup shield before every send</div>
+            <div class="ps-item"><span class="ps-dot">&#10003;</span> Under 15-min speed-to-lead from intent signal</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pipeline -->
+      <div>
+        <div class="sec-label">Six-Step Autonomous Pipeline</div>
+        <div class="pipeline-row">
+          <div class="pipe-box">
+            <div class="pipe-num-badge">1</div>
+            <div class="pipe-name">Lead Intake</div>
+            <div class="pipe-tools">Apollo, Clay, Webhooks</div>
+          </div>
+          <div class="pipe-box">
+            <div class="pipe-num-badge">2</div>
+            <div class="pipe-name">Data Hub</div>
+            <div class="pipe-tools">n8n, Supabase, Dedup</div>
+          </div>
+          <div class="pipe-box">
+            <div class="pipe-num-badge">3</div>
+            <div class="pipe-name">ICP Waterfall</div>
+            <div class="pipe-tools">Clearbit, Prospeo, Amplemarket</div>
+          </div>
+          <div class="pipe-box">
+            <div class="pipe-num-badge">4</div>
+            <div class="pipe-name">AI Research</div>
+            <div class="pipe-tools">AWS Agent Core, Claude 3.5</div>
+          </div>
+          <div class="pipe-box">
+            <div class="pipe-num-badge">5</div>
+            <div class="pipe-name">Copy Engine</div>
+            <div class="pipe-tools">Skill Files, PAS, Slack Gate</div>
+          </div>
+          <div class="pipe-box">
+            <div class="pipe-num-badge">6</div>
+            <div class="pipe-name">Sequence + CRM</div>
+            <div class="pipe-tools">Smartlead, Instantly, HubSpot</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Before / After Table -->
+      <div>
+        <div class="sec-label">Before vs. After</div>
+        <table class="ba-table">
+          <thead>
+            <tr>
+              <th>Sales Step</th>
+              <th>Manual (Before)</th>
+              <th>Automated (After)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Finding Leads</td>
+              <td class="bad-cell">SDR manual pull, 2&times;/month</td>
+              <td class="good-cell">Daily 2 AM ICP scan, automated</td>
+            </tr>
+            <tr>
+              <td>CRM Check</td>
+              <td class="bad-cell">Manual Salesforce search</td>
+              <td class="good-cell">Real-time automated dedup shield</td>
+            </tr>
+            <tr>
+              <td>Research</td>
+              <td class="bad-cell">20 min/lead, websites + LinkedIn</td>
+              <td class="good-cell">3-second AI dossier via Claude 3.5</td>
+            </tr>
+            <tr>
+              <td>Email Copy</td>
+              <td class="bad-cell">Generic "Hi {{FirstName}}" template</td>
+              <td class="good-cell">Custom PAS email, 1:1 per prospect</td>
+            </tr>
+            <tr>
+              <td>Enrollment</td>
+              <td class="bad-cell">Manual CSV upload to sequencer</td>
+              <td class="good-cell">Auto-enrolled with inbox rotation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ROI Strip -->
+      <div class="roi-strip">
+        <div class="roi-item">
+          <span class="roi-num">10+</span>
+          <span class="roi-desc">Hours/Rep/Wk Saved</span>
+        </div>
+        <div class="roi-item">
+          <span class="roi-num">&#8773;5&times;</span>
+          <span class="roi-desc">SDR Force Multiplier</span>
+        </div>
+        <div class="roi-item">
+          <span class="roi-num">&lt;14d</span>
+          <span class="roi-desc">Payback Period</span>
+        </div>
+        <div class="roi-item">
+          <span class="roi-num">&lt;1.8%</span>
+          <span class="roi-desc">Email Bounce Rate</span>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div>
+        <div class="sec-label">Technology Stack</div>
+        <div class="tech-wrap">
+          <span class="tech-p">AWS Bedrock</span>
+          <span class="tech-p">Claude 3.5 Sonnet</span>
+          <span class="tech-p">n8n</span>
+          <span class="tech-p">HubSpot</span>
+          <span class="tech-p">Salesforce</span>
+          <span class="tech-p">Clay</span>
+          <span class="tech-p">Smartlead</span>
+          <span class="tech-p">Instantly</span>
+          <span class="tech-p">Apollo.io</span>
+          <span class="tech-p">Supabase</span>
+          <span class="tech-p">Clearbit</span>
+          <span class="tech-p">Slack</span>
+          <span class="tech-p">Amplemarket</span>
+          <span class="tech-p">Attio</span>
+          <span class="tech-p">Lemlist</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDEBAR -->
+    <div class="right-col">
+
+      <div class="sec-label">Service Tiers &amp; Pricing</div>
+
+      <!-- Starter -->
+      <div class="price-card price-card--starter">
+        <div class="pc-header">
+          <span class="pc-tier starter-badge">Starter</span>
+          <div style="text-align:right">
+            <div class="pc-price starter-price">$199</div>
+            <div class="pc-freq">one-time</div>
+          </div>
+        </div>
+        <div class="pc-name">Template + AI Wizard</div>
+        <ul class="pc-list">
+          <li><span class="pc-check starter-check">&#10003;</span> Production n8n workflow JSON</li>
+          <li><span class="pc-check starter-check">&#10003;</span> Kimi-powered workflow wizard</li>
+          <li><span class="pc-check starter-check">&#10003;</span> Custom AI build prompt</li>
+          <li><span class="pc-check starter-check">&#10003;</span> Environment variable guide</li>
+          <li><span class="pc-check starter-check">&#10003;</span> Self-setup documentation</li>
+        </ul>
+        <div class="pc-cta starter-cta">Download Template &rarr;</div>
+      </div>
+
+      <!-- Audit -->
+      <div class="price-card price-card--audit">
+        <div class="pc-header">
+          <span class="pc-tier audit-badge">Audit</span>
+          <div style="text-align:right">
+            <div class="pc-price audit-price">$1,500</div>
+            <div class="pc-freq">one-time</div>
+          </div>
+        </div>
+        <div class="pc-name">5-Hour Setup Sessions</div>
+        <ul class="pc-list">
+          <li><span class="pc-check audit-check">&#10003;</span> Everything in Starter</li>
+          <li><span class="pc-check audit-check">&#10003;</span> 5 hrs live setup (recorded)</li>
+          <li><span class="pc-check audit-check">&#10003;</span> CRM integration walkthrough</li>
+          <li><span class="pc-check audit-check">&#10003;</span> Sequencer + deliverability</li>
+          <li><span class="pc-check audit-check">&#10003;</span> Written SOPs delivered</li>
+        </ul>
+        <div class="pc-cta audit-cta">Book Audit &rarr;</div>
+      </div>
+
+      <!-- Full Agent -->
+      <div class="price-card price-card--full">
+        <div class="pc-header">
+          <span class="pc-tier full-badge">Full Agent</span>
+          <div style="text-align:right">
+            <div class="pc-price full-price">$9,999</div>
+            <div class="pc-freq">one-time</div>
+          </div>
+        </div>
+        <div class="pc-name">Complete Deployment</div>
+        <ul class="pc-list">
+          <li><span class="pc-check full-check">&#10003;</span> Everything in Audit</li>
+          <li><span class="pc-check full-check">&#10003;</span> AWS Agent Core deploy</li>
+          <li><span class="pc-check full-check">&#10003;</span> Custom skill files</li>
+          <li><span class="pc-check full-check">&#10003;</span> Full CRM + sequencer</li>
+          <li><span class="pc-check full-check">&#10003;</span> SDR training (4 videos)</li>
+          <li><span class="pc-check full-check">&#10003;</span> 30-day post-launch support</li>
+        </ul>
+        <div class="pc-cta full-cta">Get Full Agent &rarr;</div>
+      </div>
+
+      <!-- Guarantee -->
+      <div class="guarantee">
+        <span class="g-icon">&#128274;</span>
+        <div>
+          <div class="g-title">7-Day Money-Back Guarantee</div>
+          <div class="g-desc">If the Starter template doesn't import and run in your n8n instance within 7 days, full refund, no questions asked.</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-left">
+      <strong>Prospect Automation Engine</strong> &bull; Private Consulting &bull;
+      Production-ready n8n + AWS Agent Core outbound infrastructure
+    </div>
+    <div class="footer-contact">
+      <span>gencyai.com &nbsp;&bull;&nbsp; salesgency.com</span>
+      <span>Starter $199 &nbsp;&middot;&nbsp; Audit $1,500 &nbsp;&middot;&nbsp; Full Agent $9,999</span>
+    </div>
+  </div>
+
+</div>
+
+<button class="print-btn no-print" onclick="window.print()">&#128424; Save as PDF</button>
+
+</body>
+</html>

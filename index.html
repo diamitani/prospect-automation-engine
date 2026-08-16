@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prospect Automation Engine — AI Outbound, Built for You</title>
+  <meta name="description" content="Download the n8n workflow template, generate your custom build prompt, or get the full AI outbound engine deployed. From $199." />
+  <meta property="og:title" content="Prospect Automation Engine — AI Outbound, Built for You" />
+  <meta property="og:description" content="n8n template + Kimi-powered workflow wizard. Starter $199 · Audit $1,500 · Full Agent $9,999." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ═══════════ NAV ═══════════ -->
+<nav id="navbar" class="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo" id="logo-link">
+      <span class="logo-mark">&#9672;</span>
+      <span class="logo-wordmark">Prospect<strong>Automation</strong></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#wizard">Wizard</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#pricing" class="btn-primary nav-cta" id="nav-cta-btn">Get Started</a>
+    <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#how-it-works">How It Works</a>
+    <a href="#wizard">Workflow Wizard</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#pricing" class="btn-primary">Get Started &#8594;</a>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="hero-bg.jpg" alt="" aria-hidden="true" class="hero-img" />
+    <div class="hero-overlay"></div>
+    <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+  </div>
+  <div class="hero-content container">
+    <div class="hero-badge" id="hero-badge">
+      <span class="badge-dot"></span>
+      <span>AI-Native Outbound Infrastructure &middot; 3 Tiers Available</span>
+    </div>
+    <h1 class="hero-headline" id="hero-headline">
+      The Prospect Automation<br/>
+      <span class="gradient-text">Engine</span>
+    </h1>
+    <p class="hero-sub" id="hero-sub">
+      Download the production n8n workflow, generate your custom build prompt using our AI wizard, or have us deploy the full agent stack for you. One system. Three ways in.
+    </p>
+    <div class="hero-proof" id="hero-proof">
+      <div class="proof-stat"><span class="stat-num">$9.06M</span><span class="stat-label">Attributed Pipeline</span></div>
+      <div class="proof-divider"></div>
+      <div class="proof-stat"><span class="stat-num">3.4&#215;</span><span class="stat-label">Reply Rate Lift</span></div>
+      <div class="proof-divider"></div>
+      <div class="proof-stat"><span class="stat-num">&lt;15 min</span><span class="stat-label">Speed to Lead</span></div>
+    </div>
+    <div class="hero-tier-strip" id="hero-tier-strip">
+      <div class="tier-chip tier-chip--starter">
+        <span class="tier-label">Starter</span>
+        <span class="tier-price">$199</span>
+        <span class="tier-desc">Template + Wizard</span>
+      </div>
+      <div class="tier-arrow" aria-hidden="true">&#8594;</div>
+      <div class="tier-chip tier-chip--audit">
+        <span class="tier-label">Audit</span>
+        <span class="tier-price">$1,500</span>
+        <span class="tier-desc">5-Hr Setup Session</span>
+      </div>
+      <div class="tier-arrow" aria-hidden="true">&#8594;</div>
+      <div class="tier-chip tier-chip--full">
+        <span class="tier-label">Full Agent</span>
+        <span class="tier-price">$9,999</span>
+        <span class="tier-desc">Complete Deployment</span>
+      </div>
+    </div>
+    <div class="hero-ctas">
+      <a href="#wizard" class="btn-primary btn-lg" id="hero-cta-primary">
+        <span>Try the Workflow Wizard &#8594;</span>
+      </a>
+      <a href="#pricing" class="btn-ghost btn-lg" id="hero-cta-secondary">See Pricing</a>
+    </div>
+  </div>
+  <div class="hero-scroll-indicator" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ═══════════ PAIN POINTS ═══════════ -->
+<section class="problems" id="problems">
+  <div class="container">
+    <p class="section-label">The Problem</p>
+    <h2 class="section-title">Manual Outbound Is Killing Your Pipeline</h2>
+    <div class="problem-grid">
+      <div class="problem-card" id="problem-1">
+        <div class="problem-icon">&#9203;</div>
+        <h3>20+ Minutes Per Lead</h3>
+        <p>SDRs spend hours on research before writing a single personalized word.</p>
+      </div>
+      <div class="problem-card" id="problem-2">
+        <div class="problem-icon">&#128202;</div>
+        <h3>&lt;1% Reply Rates</h3>
+        <p>Template blasts get ignored. Real personalization requires AI at scale.</p>
+      </div>
+      <div class="problem-card" id="problem-3">
+        <div class="problem-icon">&#128184;</div>
+        <h3>CRM &amp; Sequencer Chaos</h3>
+        <p>Duplicates, cold emails to hot deals, no attribution back to revenue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ HOW IT WORKS ═══════════ -->
+<section class="how-it-works" id="how-it-works">
+  <div class="container">
+    <p class="section-label">The Engine</p>
+    <h2 class="section-title">Six-Step Autonomous Pipeline</h2>
+    <p class="section-sub">Built on n8n with AWS Agent Core and Claude AI. Runs daily. Zero manual input required.</p>
+    <div class="pipeline-wrap">
+      <div class="pipeline">
+        <div class="pipe-step reveal" id="pipe-1">
+          <div class="pipe-num">01</div>
+          <div class="pipe-body">
+            <h3>Lead Intake</h3>
+            <p>CSV, webhook, or NLP directory discovery surfaces fresh ICP targets.</p>
+            <div class="pipe-tags"><span>Webhooks</span><span>Apollo</span><span>Clay</span></div>
+          </div>
+        </div>
+        <div class="pipe-step reveal" id="pipe-2">
+          <div class="pipe-num">02</div>
+          <div class="pipe-body">
+            <h3>Data Hub</h3>
+            <p>Deduplication, domain resolution, CRM shield. No active deal gets touched.</p>
+            <div class="pipe-tags"><span>n8n</span><span>Supabase</span><span>HubSpot</span></div>
+          </div>
+        </div>
+        <div class="pipe-step reveal" id="pipe-3">
+          <div class="pipe-num">03</div>
+          <div class="pipe-body">
+            <h3>ICP Waterfall</h3>
+            <p>Seniority scoring, deliverability check, persona matching at scale.</p>
+            <div class="pipe-tags"><span>Amplemarket</span><span>Clearbit</span><span>Prospeo</span></div>
+          </div>
+        </div>
+        <div class="pipe-step reveal" id="pipe-4">
+          <div class="pipe-num">04</div>
+          <div class="pipe-body">
+            <h3>AI Research</h3>
+            <p>Deep account intel — news, 10-Ks, job posts — builds a prospect dossier.</p>
+            <div class="pipe-tags"><span>Agent Core</span><span>Claude 3.5</span></div>
+          </div>
+        </div>
+        <div class="pipe-step reveal" id="pipe-5">
+          <div class="pipe-num">05</div>
+          <div class="pipe-body">
+            <h3>Dynamic Copy</h3>
+            <p>PAS-framework email variants with optional Slack approval gate.</p>
+            <div class="pipe-tags"><span>Skill Files</span><span>PAS</span><span>Notion</span></div>
+          </div>
+        </div>
+        <div class="pipe-step reveal" id="pipe-6">
+          <div class="pipe-num">06</div>
+          <div class="pipe-body">
+            <h3>Sequence + CRM</h3>
+            <p>Auto-enroll, inbox rotation, deal stage sync on reply.</p>
+            <div class="pipe-tags"><span>Smartlead</span><span>Instantly</span><span>Salesforce</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ WIZARD ═══════════ -->
+<section class="wizard-section" id="wizard">
+  <div class="container">
+    <p class="section-label">AI Workflow Wizard</p>
+    <h2 class="section-title">Generate Your Custom Build</h2>
+    <p class="section-sub">Answer 5 questions about your stack. Our AI (powered by Kimi) will generate a customized n8n workflow JSON and a build prompt you can use to extend it further.</p>
+
+    <div class="wizard-shell" id="wizard-shell">
+
+      <!-- Step 1: ICP -->
+      <div class="wizard-panel active" id="wiz-panel-1">
+        <div class="wiz-progress"><div class="wiz-progress-bar" style="width:20%"></div></div>
+        <div class="wiz-panel-inner">
+          <div class="wiz-step-label">Step 1 of 5</div>
+          <h3>Who do you sell to?</h3>
+          <p class="wiz-desc">Describe your Ideal Customer Profile. The more specific, the better the output.</p>
+          <div class="wiz-field-group">
+            <label class="wiz-label">Industry / Vertical</label>
+            <input type="text" id="icp-industry" class="wiz-input" placeholder="e.g. B2B SaaS, Fintech, Professional Services" />
+          </div>
+          <div class="wiz-field-group">
+            <label class="wiz-label">Company Size</label>
+            <div class="wiz-chip-group" id="icp-size-group">
+              <button class="wiz-chip" data-val="1-10">1–10</button>
+              <button class="wiz-chip" data-val="11-50">11–50</button>
+              <button class="wiz-chip" data-val="51-200">51–200</button>
+              <button class="wiz-chip" data-val="201-1000">201–1K</button>
+              <button class="wiz-chip" data-val="1000+">1K+</button>
+            </div>
+          </div>
+          <div class="wiz-field-group">
+            <label class="wiz-label">Target Titles (comma separated)</label>
+            <input type="text" id="icp-titles" class="wiz-input" placeholder="e.g. VP Sales, Head of Revenue, CRO" />
+          </div>
+          <div class="wiz-actions">
+            <button class="btn-ghost" onclick="wizBack()">&#8592; Back</button>
+            <button class="btn-primary" id="wiz-step1-next">Next &#8594;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: CRM -->
+      <div class="wizard-panel" id="wiz-panel-2">
+        <div class="wiz-progress"><div class="wiz-progress-bar" style="width:40%"></div></div>
+        <div class="wiz-panel-inner">
+          <div class="wiz-step-label">Step 2 of 5</div>
+          <h3>What CRM are you using?</h3>
+          <p class="wiz-desc">We'll wire deduplication and deal sync specifically for your platform.</p>
+          <div class="wiz-card-grid" id="crm-group">
+            <button class="wiz-option-card" data-val="HubSpot">
+              <span class="woc-icon">&#128240;</span>
+              <span class="woc-label">HubSpot</span>
+            </button>
+            <button class="wiz-option-card" data-val="Salesforce">
+              <span class="woc-icon">&#9749;</span>
+              <span class="woc-label">Salesforce</span>
+            </button>
+            <button class="wiz-option-card" data-val="Attio">
+              <span class="woc-icon">&#9889;</span>
+              <span class="woc-label">Attio</span>
+            </button>
+            <button class="wiz-option-card" data-val="Pipedrive">
+              <span class="woc-icon">&#128200;</span>
+              <span class="woc-label">Pipedrive</span>
+            </button>
+            <button class="wiz-option-card" data-val="Airtable">
+              <span class="woc-icon">&#128202;</span>
+              <span class="woc-label">Airtable</span>
+            </button>
+            <button class="wiz-option-card" data-val="None / Building">
+              <span class="woc-icon">&#128736;</span>
+              <span class="woc-label">None / Building</span>
+            </button>
+          </div>
+          <div class="wiz-actions">
+            <button class="btn-ghost" onclick="wizBack()">&#8592; Back</button>
+            <button class="btn-primary" id="wiz-step2-next">Next &#8594;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: Sequencer -->
+      <div class="wizard-panel" id="wiz-panel-3">
+        <div class="wiz-progress"><div class="wiz-progress-bar" style="width:60%"></div></div>
+        <div class="wiz-panel-inner">
+          <div class="wiz-step-label">Step 3 of 5</div>
+          <h3>What email sequencer do you use?</h3>
+          <p class="wiz-desc">Auto-enrollment, inbox pool rotation, and reply detection will be wired to your platform.</p>
+          <div class="wiz-card-grid" id="seq-group">
+            <button class="wiz-option-card" data-val="Smartlead">
+              <span class="woc-icon">&#9889;</span>
+              <span class="woc-label">Smartlead</span>
+            </button>
+            <button class="wiz-option-card" data-val="Instantly">
+              <span class="woc-icon">&#127774;</span>
+              <span class="woc-label">Instantly</span>
+            </button>
+            <button class="wiz-option-card" data-val="Lemlist">
+              <span class="woc-icon">&#128140;</span>
+              <span class="woc-label">Lemlist</span>
+            </button>
+            <button class="wiz-option-card" data-val="Apollo Sequences">
+              <span class="woc-icon">&#127756;</span>
+              <span class="woc-label">Apollo</span>
+            </button>
+            <button class="wiz-option-card" data-val="Outreach">
+              <span class="woc-icon">&#128231;</span>
+              <span class="woc-label">Outreach</span>
+            </button>
+            <button class="wiz-option-card" data-val="None / Setting Up">
+              <span class="woc-icon">&#128736;</span>
+              <span class="woc-label">None / Setting Up</span>
+            </button>
+          </div>
+          <div class="wiz-actions">
+            <button class="btn-ghost" onclick="wizBack()">&#8592; Back</button>
+            <button class="btn-primary" id="wiz-step3-next">Next &#8594;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4: Enrichment -->
+      <div class="wizard-panel" id="wiz-panel-4">
+        <div class="wiz-progress"><div class="wiz-progress-bar" style="width:80%"></div></div>
+        <div class="wiz-panel-inner">
+          <div class="wiz-step-label">Step 4 of 5</div>
+          <h3>Which enrichment tools do you have access to?</h3>
+          <p class="wiz-desc">Select all that apply. We'll build a waterfall from best to fallback.</p>
+          <div class="wiz-card-grid multi" id="enrich-group">
+            <button class="wiz-option-card" data-val="Apollo.io">
+              <span class="woc-icon">&#127756;</span>
+              <span class="woc-label">Apollo.io</span>
+            </button>
+            <button class="wiz-option-card" data-val="Clay">
+              <span class="woc-icon">&#129520;</span>
+              <span class="woc-label">Clay</span>
+            </button>
+            <button class="wiz-option-card" data-val="Clearbit">
+              <span class="woc-icon">&#128269;</span>
+              <span class="woc-label">Clearbit</span>
+            </button>
+            <button class="wiz-option-card" data-val="Amplemarket">
+              <span class="woc-icon">&#127987;</span>
+              <span class="woc-label">Amplemarket</span>
+            </button>
+            <button class="wiz-option-card" data-val="Prospeo">
+              <span class="woc-icon">&#128207;</span>
+              <span class="woc-label">Prospeo</span>
+            </button>
+            <button class="wiz-option-card" data-val="LinkedIn Sales Navigator">
+              <span class="woc-icon">&#128101;</span>
+              <span class="woc-label">LinkedIn Nav</span>
+            </button>
+            <button class="wiz-option-card" data-val="ZoomInfo">
+              <span class="woc-icon">&#128202;</span>
+              <span class="woc-label">ZoomInfo</span>
+            </button>
+            <button class="wiz-option-card" data-val="None Yet">
+              <span class="woc-icon">&#10006;</span>
+              <span class="woc-label">None Yet</span>
+            </button>
+          </div>
+          <div class="wiz-actions">
+            <button class="btn-ghost" onclick="wizBack()">&#8592; Back</button>
+            <button class="btn-primary" id="wiz-step4-next">Next &#8594;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 5: Volume + Goals -->
+      <div class="wizard-panel" id="wiz-panel-5">
+        <div class="wiz-progress"><div class="wiz-progress-bar" style="width:100%"></div></div>
+        <div class="wiz-panel-inner">
+          <div class="wiz-step-label">Step 5 of 5</div>
+          <h3>Volume &amp; Goals</h3>
+          <p class="wiz-desc">Last step — we'll configure the throttle and approval gates to match your target output.</p>
+          <div class="wiz-field-group">
+            <label class="wiz-label">Target daily new prospects to enroll</label>
+            <div class="wiz-chip-group" id="volume-group">
+              <button class="wiz-chip" data-val="10-25">10–25</button>
+              <button class="wiz-chip" data-val="25-50">25–50</button>
+              <button class="wiz-chip" data-val="50-100">50–100</button>
+              <button class="wiz-chip" data-val="100-250">100–250</button>
+              <button class="wiz-chip" data-val="250+">250+</button>
+            </div>
+          </div>
+          <div class="wiz-field-group">
+            <label class="wiz-label">Do you want a human approval step before emails send?</label>
+            <div class="wiz-chip-group" id="approval-group">
+              <button class="wiz-chip" data-val="Yes — Slack approval">Yes — Slack</button>
+              <button class="wiz-chip" data-val="Yes — Email approval">Yes — Email</button>
+              <button class="wiz-chip" data-val="No — fully automated">No, fully auto</button>
+            </div>
+          </div>
+          <div class="wiz-field-group">
+            <label class="wiz-label">Anything specific you want the AI to know? (optional)</label>
+            <textarea id="wiz-notes" class="wiz-input wiz-textarea" placeholder="e.g. We target CHRO at Series B+ SaaS companies in North America, we have a 3-email sequence..."></textarea>
+          </div>
+          <div class="wiz-actions">
+            <button class="btn-ghost" onclick="wizBack()">&#8592; Back</button>
+            <button class="btn-primary btn-generate" id="wiz-generate">
+              <span id="wiz-gen-label">&#127775; Generate My Workflow</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Output Panel -->
+      <div class="wizard-panel" id="wiz-panel-output">
+        <div class="wiz-panel-inner wiz-output-inner">
+          <div class="wiz-icon">&#9989;</div>
+          <h3>Your Custom Workflow Is Ready</h3>
+          <p class="wiz-desc">Download the customized n8n template and your AI-generated build prompt below.</p>
+
+          <div class="output-tabs">
+            <button class="out-tab active" id="tab-prompt" onclick="switchTab('prompt')">Build Prompt</button>
+            <button class="out-tab" id="tab-workflow" onclick="switchTab('workflow')">Workflow JSON</button>
+          </div>
+
+          <div class="output-pane" id="pane-prompt">
+            <div class="output-code-wrap">
+              <pre class="output-code" id="generated-prompt">Generating...</pre>
+            </div>
+            <div class="output-actions">
+              <button class="btn-primary" id="copy-prompt-btn" onclick="copyPrompt()">&#128203; Copy Prompt</button>
+            </div>
+          </div>
+
+          <div class="output-pane hidden" id="pane-workflow">
+            <div class="output-code-wrap">
+              <pre class="output-code" id="generated-json">Loading template...</pre>
+            </div>
+            <div class="output-actions">
+              <button class="btn-primary" id="dl-workflow-btn" onclick="downloadWorkflow()">&#8681; Download n8n JSON</button>
+              <button class="btn-ghost" id="copy-json-btn" onclick="copyJSON()">&#128203; Copy JSON</button>
+            </div>
+          </div>
+
+          <div class="output-upsell">
+            <p>&#128161; Want us to configure this for your exact stack, end-to-end?</p>
+            <a href="#pricing" class="btn-primary">See Audit &amp; Full Build Options &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Download-only panel (skipped API key) -->
+      <div class="wizard-panel" id="wiz-panel-download">
+        <div class="wiz-panel-inner wiz-output-inner">
+          <div class="wiz-icon">&#8681;</div>
+          <h3>Prospect Automation Engine — n8n Template</h3>
+          <p class="wiz-desc">Production-ready n8n workflow. Import directly into your n8n instance. Configure the environment variables documented in the JSON comments.</p>
+          <div class="dl-card">
+            <div class="dl-card-meta">
+              <span class="dl-filename">prospect-automation-engine-master.n8n.json</span>
+              <span class="dl-size">~13 KB &middot; n8n v1.x compatible</span>
+            </div>
+            <button class="btn-primary" onclick="downloadTemplate()">&#8681; Download Template</button>
+          </div>
+          <div class="output-upsell">
+            <p>&#127775; Want a version customized to your exact CRM, sequencer, and ICP?</p>
+            <a href="#wizard" class="btn-ghost" onclick="restartWizard()">Add a Kimi API key &amp; run the wizard &#8594;</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /wizard-shell -->
+  </div>
+</section>
+
+<!-- ═══════════ WHAT'S INCLUDED PER TIER ═══════════ -->
+<section class="includes" id="includes">
+  <div class="container">
+    <p class="section-label">What's Included</p>
+    <h2 class="section-title">Three Tiers. One Engine.</h2>
+    <div class="includes-grid">
+
+      <div class="inc-card inc-card--starter reveal" id="inc-starter">
+        <div class="inc-header">
+          <div class="inc-badge inc-badge--starter">Starter</div>
+          <div class="inc-price-line"><span class="inc-price">$199</span><span class="inc-freq"> one-time</span></div>
+        </div>
+        <ul class="inc-list">
+          <li><span class="inc-check">&#10003;</span> Production n8n workflow JSON download</li>
+          <li><span class="inc-check">&#10003;</span> AI workflow wizard (Kimi-powered)</li>
+          <li><span class="inc-check">&#10003;</span> Custom build prompt for your stack</li>
+          <li><span class="inc-check">&#10003;</span> Environment variable reference sheet</li>
+          <li><span class="inc-check">&#10003;</span> Self-setup documentation</li>
+          <li class="inc-not"><span class="inc-x">&#10005;</span> Live setup sessions</li>
+          <li class="inc-not"><span class="inc-x">&#10005;</span> CRM / sequencer integration</li>
+        </ul>
+        <a href="#pricing" class="btn-ghost btn-full">Download Template &#8594;</a>
+      </div>
+
+      <div class="inc-card inc-card--audit reveal" id="inc-audit">
+        <div class="inc-header">
+          <div class="inc-badge inc-badge--audit">Audit</div>
+          <div class="inc-price-line"><span class="inc-price">$1,500</span><span class="inc-freq"> one-time</span></div>
+        </div>
+        <ul class="inc-list">
+          <li><span class="inc-check">&#10003;</span> Everything in Starter</li>
+          <li><span class="inc-check">&#10003;</span> 5 hours of live setup sessions</li>
+          <li><span class="inc-check">&#10003;</span> Custom ICP + workflow architecture</li>
+          <li><span class="inc-check">&#10003;</span> CRM integration walkthrough</li>
+          <li><span class="inc-check">&#10003;</span> Sequencer + inbox warm-up setup</li>
+          <li><span class="inc-check">&#10003;</span> Recorded sessions + written SOPs</li>
+          <li class="inc-not"><span class="inc-x">&#10005;</span> AWS Agent Core deployment</li>
+        </ul>
+        <a href="#pricing" class="btn-primary btn-full">Book Audit &#8594;</a>
+      </div>
+
+      <div class="inc-card inc-card--full reveal" id="inc-full">
+        <div class="inc-header">
+          <div class="inc-badge inc-badge--full">Full Agent</div>
+          <div class="inc-price-line"><span class="inc-price">$9,999</span><span class="inc-freq"> one-time</span></div>
+        </div>
+        <ul class="inc-list">
+          <li><span class="inc-check">&#10003;</span> Everything in Audit</li>
+          <li><span class="inc-check">&#10003;</span> AWS Agent Core deployment</li>
+          <li><span class="inc-check">&#10003;</span> Custom skill files (ICP-tuned)</li>
+          <li><span class="inc-check">&#10003;</span> Full CRM + sequencer integration</li>
+          <li><span class="inc-check">&#10003;</span> Deliverability infrastructure</li>
+          <li><span class="inc-check">&#10003;</span> SDR training curriculum (4 videos)</li>
+          <li><span class="inc-check">&#10003;</span> 30-day post-launch support</li>
+        </ul>
+        <a href="#pricing" class="btn-gold btn-full">Get Full Agent &#8594;</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ TEMPLATE SHOWCASE ═══════════ -->
+<section class="template-section" id="template">
+  <div class="container">
+    <p class="section-label">The Actual Template</p>
+    <h2 class="section-title">Prospect Automation Engine — Master Workflow</h2>
+    <p class="section-sub">This is the exact production n8n workflow you get. 9 nodes, real API integrations, dual triggers, and a branching approval gate — all wired and ready to import.</p>
+
+    <!-- n8n Canvas Screenshot -->
+    <div class="canvas-frame reveal" id="canvas-frame">
+      <div class="canvas-topbar">
+        <div class="canvas-dots">
+          <span class="cdot cdot--red"></span>
+          <span class="cdot cdot--yellow"></span>
+          <span class="cdot cdot--green"></span>
+        </div>
+        <span class="canvas-title">Prospect Automation Engine — Master Production Workflow</span>
+        <div class="canvas-badges">
+          <span class="canvas-badge">n8n v1.x</span>
+          <span class="canvas-badge canvas-badge--live">9 nodes</span>
+        </div>
+      </div>
+      <div class="canvas-img-wrap">
+        <img src="n8n-workflow.jpg" alt="Prospect Automation Engine n8n workflow canvas showing 9 connected nodes" class="canvas-img" id="canvas-img" />
+        <div class="canvas-overlay-hint">Click to expand</div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+      <img src="n8n-workflow.jpg" alt="n8n workflow full view" class="lightbox-img" />
+      <button class="lightbox-close" onclick="closeLightbox()">&#10005;</button>
+    </div>
+
+    <!-- Tech Stack Banner -->
+    <div class="tech-banner reveal" id="tech-banner">
+      <div class="tech-banner-left">
+        <div class="n8n-logo-block">
+          <span class="n8n-logo-text">n8n</span>
+        </div>
+        <div>
+          <div class="tech-banner-title">Built on n8n — The Open Source Automation Engine</div>
+          <div class="tech-banner-sub">Self-host on Docker, deploy to n8n Cloud, or run on AWS EC2. You own the infra. No vendor lock-in. Full access to 400+ integrations.</div>
+        </div>
+      </div>
+      <div class="tech-banner-pills">
+        <span class="tbp">Self-hosted</span>
+        <span class="tbp">n8n Cloud</span>
+        <span class="tbp">400+ integrations</span>
+        <span class="tbp">JavaScript code nodes</span>
+        <span class="tbp">Webhook triggers</span>
+        <span class="tbp">Schedule triggers</span>
+      </div>
+    </div>
+
+    <!-- Node Breakdown Grid -->
+    <div class="node-breakdown" id="node-breakdown">
+      <div class="node-breakdown-header">
+        <p class="section-label">Node-by-Node Breakdown</p>
+        <h3 class="section-title" style="margin-bottom:0">Every Node Explained</h3>
+      </div>
+      <div class="node-grid">
+
+        <div class="node-card reveal" id="nc-01a">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--trigger">01</div>
+            <span class="node-type-chip node-type--trigger">Schedule Trigger</span>
+          </div>
+          <div class="node-name">Daily Schedule Trigger (2 AM)</div>
+          <div class="node-desc">Fires the entire pipeline automatically at 2:00 AM every day using n8n's built-in cron scheduler. No manual input required — your team wakes up to leads already researched and queued.</div>
+          <div class="node-env">
+            <span class="env-label">n8n type:</span>
+            <code class="env-val">n8n-nodes-base.scheduleTrigger</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-01b">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--trigger">01</div>
+            <span class="node-type-chip node-type--webhook">Webhook Trigger</span>
+          </div>
+          <div class="node-name">Claude Skill Webhook Intake</div>
+          <div class="node-desc">A POST webhook endpoint (<code>/prospect-automation-intake</code>) that accepts real-time lead payloads from your AI agent skill or external tools like Clay, Zapier, or Make. Dual triggers converge at Node 02.</div>
+          <div class="node-env">
+            <span class="env-label">Endpoint:</span>
+            <code class="env-val">POST /webhook/prospect-automation-intake</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-02">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--code">02</div>
+            <span class="node-type-chip node-type--code">Code Node</span>
+          </div>
+          <div class="node-name">Calculate Date Ranges &amp; Normalize Input</div>
+          <div class="node-desc">JavaScript code node that normalizes the payload regardless of which trigger fired. Sets a 24-hour lookback window (<code>startTs</code>/<code>endTs</code>), stamps the ingestion timestamp, and tags the data source for traceability downstream.</div>
+          <div class="node-env">
+            <span class="env-label">Output fields:</span>
+            <code class="env-val">startTs · endTs · ingest_timestamp · source</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-03">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--http">03</div>
+            <span class="node-type-chip node-type--http">HTTP Request</span>
+          </div>
+          <div class="node-name">Query HubSpot Intent &amp; Dedupe Companies</div>
+          <div class="node-desc">Calls the HubSpot CRM Search API to pull companies with recent intent signals within the 24-hour window. Simultaneously acts as a deduplication shield — any company already in your CRM is filtered before enrichment begins.</div>
+          <div class="node-env">
+            <span class="env-label">Env var:</span>
+            <code class="env-val">HUBSPOT_API_KEY</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-04">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--http">04</div>
+            <span class="node-type-chip node-type--http">HTTP Request</span>
+          </div>
+          <div class="node-name">Universal Data Tool Adapter</div>
+          <div class="node-desc">Enrichment waterfall — calls Amplemarket (swappable with ZoomInfo or Clay) to surface decision-maker contacts at each target company. Searches for CEO, Founder, VP Sales, CRO, and Head of Growth titles. Handles pagination automatically.</div>
+          <div class="node-env">
+            <span class="env-label">Env var:</span>
+            <code class="env-val">AMPLEMARKET_API_KEY</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal node-card--featured" id="nc-05">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--ai">05</div>
+            <span class="node-type-chip node-type--ai">AI · Claude 3.5</span>
+          </div>
+          <div class="node-name">AI Pain Point Research &amp; Copy Generator</div>
+          <div class="node-desc">The intelligence core. Calls Claude 3.5 Sonnet via Anthropic API with a structured prompt that includes the prospect's name, title, company, and your <code>CLIENT_OFFERING_SUMMARY</code>. Returns a JSON payload with <code>pain_point</code>, <code>email_subject</code>, <code>email_body</code> (PAS framework, 3 sentences), and <code>linkedin_dm</code>.</div>
+          <div class="node-env">
+            <span class="env-label">Env vars:</span>
+            <code class="env-val">ANTHROPIC_API_KEY · CLIENT_OFFERING_SUMMARY</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-06">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--logic">06</div>
+            <span class="node-type-chip node-type--logic">IF Condition</span>
+          </div>
+          <div class="node-name">Human Approval Gate</div>
+          <div class="node-desc">Boolean branch on <code>REQUIRE_HUMAN_APPROVAL</code>. When <code>true</code>, routes to the Slack notification node (Branch A) so your team can review AI copy before it sends. When <code>false</code>, passes directly to CRM upsert (Branch B) for fully automated operation.</div>
+          <div class="node-env">
+            <span class="env-label">Env var:</span>
+            <code class="env-val">REQUIRE_HUMAN_APPROVAL (true/false)</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-07">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--http">07</div>
+            <span class="node-type-chip node-type--http">HTTP Request</span>
+          </div>
+          <div class="node-name">CRM Upsert — HubSpot / Salesforce / Attio</div>
+          <div class="node-desc">Creates or updates the contact record in your CRM. Writes email, name, title, company, sets lead status to <code>IN_PROGRESS</code>, and attaches the AI-generated copy as a custom property (<code>ai_generated_copy</code>) for full attribution and SDR review.</div>
+          <div class="node-env">
+            <span class="env-label">Env var:</span>
+            <code class="env-val">HUBSPOT_API_KEY (swap for Salesforce/Attio)</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-08">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--http">08</div>
+            <span class="node-type-chip node-type--http">HTTP Request</span>
+          </div>
+          <div class="node-name">Sequence Enrollment — Amplemarket / Smartlead</div>
+          <div class="node-desc">Enrolls the contact into your configured outreach sequence, injecting the AI-generated personalized email body as a custom variable so every email in the sequence references the prospect-specific research. Inbox pool rotation handled by the sequencer.</div>
+          <div class="node-env">
+            <span class="env-label">Env var:</span>
+            <code class="env-val">AMPLEMARKET_API_KEY · OUTREACH_SEQUENCE_ID</code>
+          </div>
+        </div>
+
+        <div class="node-card reveal" id="nc-09">
+          <div class="node-card-header">
+            <div class="node-num-badge node-badge--notify">09</div>
+            <span class="node-type-chip node-type--notify">Slack Webhook</span>
+          </div>
+          <div class="node-name">Send Approval Review Notification</div>
+          <div class="node-desc">When the approval gate is enabled, posts a message to your Slack channel with the prospect's email, company name, and a flag for manual copy review. Your team clicks approve → the lead gets enrolled. Full audit trail maintained in n8n execution history.</div>
+          <div class="node-env">
+            <span class="env-label">Env var:</span>
+            <code class="env-val">SLACK_WEBHOOK_PATH</code>
+          </div>
+        </div>
+
+      </div><!-- /node-grid -->
+
+      <!-- Env Vars Reference -->
+      <div class="env-ref reveal" id="env-ref">
+        <div class="env-ref-header">
+          <span class="node-type-chip node-type--code" style="font-size:0.7rem">&#128196; Environment Variables</span>
+          <span class="env-ref-title">Complete .env Reference</span>
+        </div>
+        <div class="env-table-wrap">
+          <table class="env-table">
+            <thead><tr><th>Variable</th><th>Required</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><code>HUBSPOT_API_KEY</code></td><td><span class="req-badge req--yes">Required</span></td><td>HubSpot private app token for CRM search, dedup, and contact upsert</td></tr>
+              <tr><td><code>AMPLEMARKET_API_KEY</code></td><td><span class="req-badge req--yes">Required</span></td><td>Amplemarket bearer token for contact enrichment and sequence enrollment</td></tr>
+              <tr><td><code>ANTHROPIC_API_KEY</code></td><td><span class="req-badge req--yes">Required</span></td><td>Claude 3.5 Sonnet API key for AI research and PAS copy generation</td></tr>
+              <tr><td><code>CLIENT_OFFERING_SUMMARY</code></td><td><span class="req-badge req--yes">Required</span></td><td>1–3 sentence description of your product/service, injected into every AI prompt</td></tr>
+              <tr><td><code>OUTREACH_SEQUENCE_ID</code></td><td><span class="req-badge req--yes">Required</span></td><td>The ID of the Amplemarket/Smartlead sequence to enroll contacts into</td></tr>
+              <tr><td><code>REQUIRE_HUMAN_APPROVAL</code></td><td><span class="req-badge req--opt">Optional</span></td><td>Set to <code>true</code> to route all leads to Slack review before sending. Default: <code>false</code></td></tr>
+              <tr><td><code>SLACK_WEBHOOK_PATH</code></td><td><span class="req-badge req--opt">Optional</span></td><td>Slack incoming webhook path (only needed if REQUIRE_HUMAN_APPROVAL is true)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div><!-- /node-breakdown -->
+  </div>
+</section>
+
+<!-- ═══════════ DOWNLOADS HUB ═══════════ -->
+<section class="downloads-section" id="downloads">
+  <div class="container">
+    <p class="section-label">Downloads</p>
+    <h2 class="section-title">Everything in the Package</h2>
+    <p class="section-sub">All files are production-ready. Import, configure env vars, and run.</p>
+    <div class="download-grid">
+
+      <div class="dl-item reveal" id="dl-workflow">
+        <div class="dl-item-icon dl-icon--n8n">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+        </div>
+        <div class="dl-item-body">
+          <div class="dl-item-name">prospect-automation-engine-master.n8n.json</div>
+          <div class="dl-item-meta">n8n workflow &middot; 9 nodes &middot; 13 KB &middot; v1.x compatible</div>
+          <div class="dl-item-desc">The complete production n8n workflow. Import directly into n8n via Workflows → Import from File. Reconnect credentials and set env vars.</div>
+        </div>
+        <button class="dl-btn" onclick="downloadFile('prospect-automation-engine-master.n8n.json','prospect-automation-engine-master.n8n.json','application/json')" id="dl-btn-workflow">&#8681; Download</button>
+      </div>
+
+      <div class="dl-item reveal" id="dl-skill-main">
+        <div class="dl-item-icon dl-icon--skill">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+        </div>
+        <div class="dl-item-body">
+          <div class="dl-item-name">prospect-automation.skill.md</div>
+          <div class="dl-item-meta">Skill file &middot; AI agent definition &middot; Markdown</div>
+          <div class="dl-item-desc">Core orchestration skill. Defines ICP targeting logic, research depth, copy framework, and agent behavior for the full pipeline.</div>
+        </div>
+        <button class="dl-btn" onclick="fetchAndDownload('../prospect-automation.skill.md','prospect-automation.skill.md')" id="dl-btn-skill-main">&#8681; Download</button>
+      </div>
+
+      <div class="dl-item reveal" id="dl-skill-n8n">
+        <div class="dl-item-icon dl-icon--skill">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <div class="dl-item-body">
+          <div class="dl-item-name">n8n-engineer.skill.md</div>
+          <div class="dl-item-meta">Skill file &middot; Workflow generator &middot; Markdown</div>
+          <div class="dl-item-desc">AI skill that generates and modifies n8n workflow JSON from natural language. Use to extend or customize the engine without writing code.</div>
+        </div>
+        <button class="dl-btn" onclick="fetchAndDownload('../n8n-engineer.skill.md','n8n-engineer.skill.md')" id="dl-btn-skill-n8n">&#8681; Download</button>
+      </div>
+
+      <div class="dl-item reveal" id="dl-skill-clay">
+        <div class="dl-item-icon dl-icon--skill">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </div>
+        <div class="dl-item-body">
+          <div class="dl-item-name">clay-enrichment-agent.skill.md</div>
+          <div class="dl-item-meta">Skill file &middot; Clay waterfall logic &middot; Markdown</div>
+          <div class="dl-item-desc">Controls Clay enrichment sequences, column definitions, and data quality thresholds. Plug into Node 04 as a drop-in replacement for Amplemarket.</div>
+        </div>
+        <button class="dl-btn" onclick="fetchAndDownload('../clay-enrichment-agent.skill.md','clay-enrichment-agent.skill.md')" id="dl-btn-skill-clay">&#8681; Download</button>
+      </div>
+
+      <div class="dl-item reveal" id="dl-skill-crm">
+        <div class="dl-item-icon dl-icon--skill">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <div class="dl-item-body">
+          <div class="dl-item-name">crm-sync-agent.skill.md</div>
+          <div class="dl-item-meta">Skill file &middot; CRM integration &middot; Markdown</div>
+          <div class="dl-item-desc">Manages bidirectional CRM sync, deal stage mapping, and contact record creation/update logic for HubSpot, Salesforce, and Attio.</div>
+        </div>
+        <button class="dl-btn" onclick="fetchAndDownload('../crm-sync-agent.skill.md','crm-sync-agent.skill.md')" id="dl-btn-skill-crm">&#8681; Download</button>
+      </div>
+
+      <div class="dl-item reveal" id="dl-case-study">
+        <div class="dl-item-icon dl-icon--doc">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div class="dl-item-body">
+          <div class="dl-item-name">Setup + Implementation Guide</div>
+          <div class="dl-item-meta">Documentation &middot; Phase-by-phase &middot; Markdown</div>
+          <div class="dl-item-desc">3-phase implementation guide: environment setup, configuration checklist, and 3 build prompts for tailoring the ICP, copy framework, and CRM sync.</div>
+        </div>
+        <button class="dl-btn" onclick="fetchAndDownload('../self-serve-implementation-guide.md','implementation-guide.md')" id="dl-btn-guide">&#8681; Download</button>
+      </div>
+
+    </div>
+
+    <div class="dl-bundle-cta reveal" id="dl-bundle">
+      <div class="dl-bundle-inner">
+        <div>
+          <div class="dl-bundle-title">&#128230; Download Full Package</div>
+          <div class="dl-bundle-desc">Get the workflow JSON + all 4 skill files + implementation guide in one click. Available with Starter ($199) and above.</div>
+        </div>
+        <a href="#pricing" class="btn-primary">Unlock Full Bundle &#8594;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ S3 / DATABASE ARCHITECTURE ═══════════ -->
+<section class="infra-section" id="infrastructure">
+  <div class="container">
+    <p class="section-label">Infrastructure &amp; Data Architecture</p>
+    <h2 class="section-title">S3 Bucket + Database Schema</h2>
+    <p class="section-sub">Production-ready storage structure for workflow runs, agent instances, outputs, and downloaded assets — included in the Full Agent tier.</p>
+
+    <div class="infra-grid">
+
+      <!-- S3 Tree -->
+      <div class="infra-card reveal" id="infra-s3">
+        <div class="infra-card-header">
+          <div class="infra-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <span class="infra-card-title">S3 Bucket Structure</span>
+          <span class="infra-badge">AWS S3</span>
+        </div>
+        <div class="s3-tree">
+          <div class="s3-bucket">s3://prospect-automation-engine/</div>
+          <div class="s3-branch">
+            <div class="s3-folder" data-depth="1">&#128193; workflows/</div>
+            <div class="s3-file" data-depth="2">&#128196; master-workflow.n8n.json</div>
+            <div class="s3-file" data-depth="2">&#128196; {client-id}-custom.n8n.json</div>
+            <div class="s3-file s3-file--meta" data-depth="2">&#128196; version-manifest.json</div>
+
+            <div class="s3-folder" data-depth="1">&#128193; runs/</div>
+            <div class="s3-folder" data-depth="2">&#128193; {YYYY-MM-DD}/</div>
+            <div class="s3-file" data-depth="3">&#128196; run-{uuid}-input.json</div>
+            <div class="s3-file" data-depth="3">&#128196; run-{uuid}-output.json</div>
+            <div class="s3-file s3-file--meta" data-depth="3">&#128196; run-{uuid}-meta.json</div>
+
+            <div class="s3-folder" data-depth="1">&#128193; agents/</div>
+            <div class="s3-folder" data-depth="2">&#128193; {agent-instance-id}/</div>
+            <div class="s3-file" data-depth="3">&#128196; config.json</div>
+            <div class="s3-file" data-depth="3">&#128196; skill-files/</div>
+            <div class="s3-file" data-depth="3">&#128196; execution-log.jsonl</div>
+
+            <div class="s3-folder" data-depth="1">&#128193; outputs/</div>
+            <div class="s3-folder" data-depth="2">&#128193; prospects/</div>
+            <div class="s3-file" data-depth="3">&#128196; {date}-enriched-leads.csv</div>
+            <div class="s3-file" data-depth="3">&#128196; {date}-ai-copy.json</div>
+            <div class="s3-file" data-depth="3">&#128196; {date}-crm-sync-report.json</div>
+
+            <div class="s3-folder" data-depth="1">&#128193; downloads/</div>
+            <div class="s3-file" data-depth="2">&#128196; {user-id}/template.n8n.json</div>
+            <div class="s3-file" data-depth="2">&#128196; {user-id}/build-prompt.md</div>
+            <div class="s3-file s3-file--meta" data-depth="2">&#128196; {user-id}/access-log.json</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DB Schema -->
+      <div class="infra-card reveal" id="infra-db">
+        <div class="infra-card-header">
+          <div class="infra-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <span class="infra-card-title">Database Schema</span>
+          <span class="infra-badge infra-badge--db">Supabase / PostgreSQL</span>
+        </div>
+        <div class="db-tables">
+
+          <div class="db-table">
+            <div class="db-table-name">workflow_runs</div>
+            <div class="db-cols">
+              <div class="db-col"><code class="col-pk">id</code><span class="col-type">uuid PRIMARY KEY</span></div>
+              <div class="db-col"><code>agent_instance_id</code><span class="col-type">uuid FK</span></div>
+              <div class="db-col"><code>trigger_type</code><span class="col-type">text (schedule|webhook)</span></div>
+              <div class="db-col"><code>status</code><span class="col-type">text (running|success|error)</span></div>
+              <div class="db-col"><code>leads_processed</code><span class="col-type">integer</span></div>
+              <div class="db-col"><code>leads_enrolled</code><span class="col-type">integer</span></div>
+              <div class="db-col"><code>s3_output_path</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>started_at</code><span class="col-type">timestamptz</span></div>
+              <div class="db-col"><code>completed_at</code><span class="col-type">timestamptz</span></div>
+            </div>
+          </div>
+
+          <div class="db-table">
+            <div class="db-table-name">agent_instances</div>
+            <div class="db-cols">
+              <div class="db-col"><code class="col-pk">id</code><span class="col-type">uuid PRIMARY KEY</span></div>
+              <div class="db-col"><code>client_id</code><span class="col-type">uuid FK</span></div>
+              <div class="db-col"><code>crm_type</code><span class="col-type">text (hubspot|salesforce|attio)</span></div>
+              <div class="db-col"><code>sequencer_type</code><span class="col-type">text (smartlead|amplemarket)</span></div>
+              <div class="db-col"><code>approval_gate</code><span class="col-type">boolean</span></div>
+              <div class="db-col"><code>daily_limit</code><span class="col-type">integer</span></div>
+              <div class="db-col"><code>icp_config</code><span class="col-type">jsonb</span></div>
+              <div class="db-col"><code>s3_config_path</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>created_at</code><span class="col-type">timestamptz</span></div>
+            </div>
+          </div>
+
+          <div class="db-table">
+            <div class="db-table-name">prospect_outputs</div>
+            <div class="db-cols">
+              <div class="db-col"><code class="col-pk">id</code><span class="col-type">uuid PRIMARY KEY</span></div>
+              <div class="db-col"><code>run_id</code><span class="col-type">uuid FK → workflow_runs</span></div>
+              <div class="db-col"><code>email</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>company_name</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>title</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>pain_point</code><span class="col-type">text (AI-generated)</span></div>
+              <div class="db-col"><code>email_body</code><span class="col-type">text (PAS copy)</span></div>
+              <div class="db-col"><code>crm_contact_id</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>enrolled_at</code><span class="col-type">timestamptz</span></div>
+            </div>
+          </div>
+
+          <div class="db-table">
+            <div class="db-table-name">download_access</div>
+            <div class="db-cols">
+              <div class="db-col"><code class="col-pk">id</code><span class="col-type">uuid PRIMARY KEY</span></div>
+              <div class="db-col"><code>user_email</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>tier</code><span class="col-type">text (starter|audit|full)</span></div>
+              <div class="db-col"><code>stripe_payment_id</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>s3_download_prefix</code><span class="col-type">text</span></div>
+              <div class="db-col"><code>downloaded_at</code><span class="col-type">timestamptz[]</span></div>
+              <div class="db-col"><code>expires_at</code><span class="col-type">timestamptz</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- /infra-grid -->
+  </div>
+</section>
+
+<!-- ═══════════ PRICING + CHECKOUT ═══════════ -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <p class="section-label">Pricing &amp; Checkout</p>
+    <h2 class="section-title">Pick Your Starting Point</h2>
+    <p class="section-sub">All tiers include full code ownership. No recurring license. No lock-in.</p>
+
+    <div class="pricing-grid">
+
+      <!-- STARTER -->
+      <div class="price-card reveal" id="price-starter">
+        <div class="price-tag-strip price-tag--starter">Self-Serve</div>
+        <div class="price-card-body">
+          <h3 class="price-tier-name">Starter</h3>
+          <div class="price-amount">
+            <span class="price-currency">$</span>
+            <span class="price-num">199</span>
+          </div>
+          <p class="price-desc">Download the n8n template and generate a custom build prompt for your exact stack using our AI wizard.</p>
+          <ul class="price-features">
+            <li><span class="check">&#10003;</span> n8n workflow JSON download</li>
+            <li><span class="check">&#10003;</span> Kimi-powered workflow wizard</li>
+            <li><span class="check">&#10003;</span> Customized build prompt</li>
+            <li><span class="check">&#10003;</span> Setup documentation</li>
+          </ul>
+          <!-- REPLACE HREF WITH YOUR STRIPE PAYMENT LINK -->
+          <a href="https://buy.stripe.com/REPLACE_STARTER_LINK"
+             target="_blank" rel="noopener"
+             class="btn-primary btn-full checkout-btn"
+             id="checkout-starter"
+             data-tier="starter">
+            Buy Now — $199 &#8594;
+          </a>
+          <p class="checkout-note">Secure checkout via Stripe &middot; Instant delivery</p>
+        </div>
+      </div>
+
+      <!-- AUDIT -->
+      <div class="price-card price-card--featured reveal" id="price-audit">
+        <div class="price-tag-strip price-tag--audit">Most Popular</div>
+        <div class="price-card-body">
+          <h3 class="price-tier-name">Audit + Setup</h3>
+          <div class="price-amount">
+            <span class="price-currency">$</span>
+            <span class="price-num">1,500</span>
+          </div>
+          <p class="price-desc">5 hours of live sessions. We configure your CRM, sequencer, and workflow together. You leave with a running system.</p>
+          <ul class="price-features">
+            <li><span class="check">&#10003;</span> Everything in Starter</li>
+            <li><span class="check">&#10003;</span> 5 hrs live setup (recorded)</li>
+            <li><span class="check">&#10003;</span> CRM integration walkthrough</li>
+            <li><span class="check">&#10003;</span> Sequencer + deliverability setup</li>
+            <li><span class="check">&#10003;</span> Written SOPs delivered</li>
+          </ul>
+          <!-- REPLACE HREF WITH YOUR STRIPE PAYMENT LINK -->
+          <a href="https://buy.stripe.com/REPLACE_AUDIT_LINK"
+             target="_blank" rel="noopener"
+             class="btn-primary btn-full checkout-btn"
+             id="checkout-audit"
+             data-tier="audit">
+            Book Audit — $1,500 &#8594;
+          </a>
+          <p class="checkout-note">Secure checkout via Stripe &middot; Calendly link sent post-purchase</p>
+        </div>
+      </div>
+
+      <!-- FULL AGENT -->
+      <div class="price-card price-card--gold reveal" id="price-full">
+        <div class="price-tag-strip price-tag--full">Full Build</div>
+        <div class="price-card-body">
+          <h3 class="price-tier-name">Full Agent Deploy</h3>
+          <div class="price-amount">
+            <span class="price-currency">$</span>
+            <span class="price-num">9,999</span>
+          </div>
+          <p class="price-desc">We build, deploy, and hand off your complete AI outbound engine — AWS Agent Core, n8n, CRM, sequencer, skill files.</p>
+          <ul class="price-features">
+            <li><span class="check">&#10003;</span> Everything in Audit</li>
+            <li><span class="check">&#10003;</span> AWS Bedrock Agent Core</li>
+            <li><span class="check">&#10003;</span> Custom skill files + copy engine</li>
+            <li><span class="check">&#10003;</span> Full CRM + sequencer integration</li>
+            <li><span class="check">&#10003;</span> 30-day post-launch support</li>
+            <li><span class="check">&#10003;</span> Full code ownership</li>
+          </ul>
+          <!-- REPLACE HREF WITH YOUR STRIPE PAYMENT LINK OR CALENDLY -->
+          <a href="https://buy.stripe.com/REPLACE_FULL_LINK"
+             target="_blank" rel="noopener"
+             class="btn-gold btn-full checkout-btn"
+             id="checkout-full"
+             data-tier="full">
+            Get Full Agent — $9,999 &#8594;
+          </a>
+          <p class="checkout-note">Secure checkout via Stripe &middot; Kickoff call scheduled within 24 hrs</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Guarantee bar -->
+    <div class="guarantee-bar reveal" id="guarantee-bar">
+      <span class="guarantee-icon">&#128274;</span>
+      <div>
+        <strong>No-Risk Guarantee</strong>
+        <span> &mdash; If the template doesn't work in your n8n instance within 7 days, we'll refund the $199 in full. Audit and Full Agent sessions are non-refundable but credited toward your next tier.</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════ TECH STACK ═══════════ -->
+<section class="tech-stack" id="tech-stack">
+  <div class="container">
+    <p class="section-label">Built On</p>
+    <h2 class="section-title">Enterprise-Grade Stack</h2>
+    <div class="tech-grid">
+      <div class="tech-pill reveal" id="tech-aws">AWS Bedrock</div>
+      <div class="tech-pill reveal" id="tech-claude">Claude 3.5</div>
+      <div class="tech-pill reveal" id="tech-kimi">Kimi (Moonshot)</div>
+      <div class="tech-pill reveal" id="tech-n8n">n8n</div>
+      <div class="tech-pill reveal" id="tech-hubspot">HubSpot</div>
+      <div class="tech-pill reveal" id="tech-salesforce">Salesforce</div>
+      <div class="tech-pill reveal" id="tech-clay">Clay</div>
+      <div class="tech-pill reveal" id="tech-smartlead">Smartlead</div>
+      <div class="tech-pill reveal" id="tech-instantly">Instantly</div>
+      <div class="tech-pill reveal" id="tech-apollo">Apollo.io</div>
+      <div class="tech-pill reveal" id="tech-supabase">Supabase</div>
+      <div class="tech-pill reveal" id="tech-slack">Slack</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ METRICS ═══════════ -->
+<section class="social-proof" id="social-proof">
+  <div class="container">
+    <p class="section-label">Track Record</p>
+    <div class="metric-row">
+      <div class="big-metric reveal" id="metric-pipeline">
+        <span class="big-num" data-target="9.06" data-prefix="$" data-suffix="M">$0M</span>
+        <span class="big-label">Total attributed pipeline</span>
+      </div>
+      <div class="big-metric reveal" id="metric-exec">
+        <span class="big-num" data-target="166" data-prefix="" data-suffix="">0</span>
+        <span class="big-label">Production executions</span>
+      </div>
+      <div class="big-metric reveal" id="metric-mql">
+        <span class="big-num" data-target="72" data-prefix="" data-suffix="%">0%</span>
+        <span class="big-label">Automated MQL rate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FAQ ═══════════ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <p class="section-label">FAQ</p>
+    <h2 class="section-title">Frequently Asked</h2>
+    <div class="faq-list">
+      <div class="faq-item reveal" id="faq-1">
+        <button class="faq-q" aria-expanded="false">What do I get with the $199 Starter?</button>
+        <div class="faq-a"><p>The production n8n workflow JSON ready to import, plus access to the AI wizard that collects your CRM, sequencer, and ICP details and generates a customized build prompt via the Kimi API. You also get a full environment variable reference sheet and setup docs.</p></div>
+      </div>
+      <div class="faq-item reveal" id="faq-2">
+        <button class="faq-q" aria-expanded="false">What happens after I purchase the Audit?</button>
+        <div class="faq-a"><p>After payment you'll receive a Calendly link to book your first session. We schedule up to 5 hours across 1–3 working sessions. Sessions are recorded and you receive a written summary of all setup steps taken.</p></div>
+      </div>
+      <div class="faq-item reveal" id="faq-3">
+        <button class="faq-q" aria-expanded="false">Do I need a Kimi API key to use the wizard?</button>
+        <div class="faq-a"><p>Yes — the wizard calls the Kimi (Moonshot AI) API in your browser. Your key is used client-side only and never stored or transmitted to our servers. A free tier key from platform.moonshot.cn is enough for wizard use. You can also skip the wizard and download the base template directly.</p></div>
+      </div>
+      <div class="faq-item reveal" id="faq-4">
+        <button class="faq-q" aria-expanded="false">Can I use the n8n template on my existing n8n Cloud instance?</button>
+        <div class="faq-a"><p>Yes. Import the JSON directly via n8n's workflow import feature. The template supports both self-hosted and n8n Cloud. You'll need to reconnect credentials for each service (HubSpot, Smartlead, etc.) using n8n's built-in credential manager.</p></div>
+      </div>
+      <div class="faq-item reveal" id="faq-5">
+        <button class="faq-q" aria-expanded="false">Is there a monthly fee after purchase?</button>
+        <div class="faq-a"><p>No. All tiers are one-time payments. You own the code. Your only recurring costs are the third-party tools you choose (n8n, CRM, sequencer, enrichment), all of which you control directly.</p></div>
+      </div>
+      <div class="faq-item reveal" id="faq-6">
+        <button class="faq-q" aria-expanded="false">How long does the Full Agent deployment take?</button>
+        <div class="faq-a"><p>Typically 2–3 weeks from kickoff to first automated send. Complex multi-region or custom enrichment setups can run to 4–5 weeks.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-left">
+      <a href="#" class="logo footer-logo">
+        <span class="logo-mark">&#9672;</span>
+        <span class="logo-wordmark">Prospect<strong>Automation</strong></span>
+      </a>
+      <p class="footer-tagline">AI Revenue Infrastructure &middot; n8n Workflow Engine</p>
+    </div>
+    <div class="footer-links">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#wizard">Wizard</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Prospect Automation Engine &middot; All rights reserved &middot; Private Consulting</p>
+  </div>
+</footer>
+
+<!-- LOADING OVERLAY -->
+<div id="gen-loading-overlay" class="gen-overlay hidden">
+  <div class="gen-loader-inner">
+    <div class="gen-spinner"></div>
+    <p id="gen-loader-msg">Generating your custom workflow...</p>
+    <div class="gen-steps-list">
+      <div class="gen-step" id="gstep-1">&#10003; Analyzing your ICP</div>
+      <div class="gen-step" id="gstep-2">&#9675; Building enrichment waterfall</div>
+      <div class="gen-step" id="gstep-3">&#9675; Configuring CRM + sequencer</div>
+      <div class="gen-step" id="gstep-4">&#9675; Writing your build prompt</div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
